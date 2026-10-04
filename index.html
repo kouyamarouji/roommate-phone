@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5efe5">
+  <meta name="theme-color" content="#fff8fc">
   <meta name="description" content="スマートフォンでめいとの日々を過ごす、同居生活コミュニケーションADV『ROOMMATE PHONE ～一ノ瀬めい～』公式サイト。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
@@ -11,28 +11,28 @@
   <meta property="og:description" content="一緒に暮らした時間は、いつか思い出になる。">
   <title>ROOMMATE PHONE ～一ノ瀬めい～ | 公式サイト</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
   <a class="skip-link" href="#main">本文へ移動</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
   <header class="site-header" id="top">
     <div class="header-inner">
       <a class="brand" href="#top" aria-label="ROOMMATE PHONE トップへ">
-        <span class="brand-en">ROOMMATE PHONE</span>
-        <span class="brand-ja">一ノ瀬めい</span>
+        <span class="brand-symbol">RP</span>
+        <span class="brand-text"><b>ROOMMATE PHONE</b><small>～ 一ノ瀬めい ～</small></span>
       </a>
-
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">
-        <span></span><span></span><span></span>
-        <span class="sr-only">メニューを開く</span>
+        <span></span><span></span><span></span><span class="sr-only">メニューを開く</span>
       </button>
-
       <nav class="site-nav" id="global-nav" aria-label="メインナビゲーション">
         <a href="#concept">Concept</a>
         <a href="#story">Story</a>
+        <a href="#world">World</a>
         <a href="#character">Character</a>
         <a href="#system">System</a>
+        <a href="#screen">Screen</a>
         <a href="#product">Product</a>
       </nav>
     </div>
@@ -40,161 +40,173 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-wash hero-wash-one"></div>
-      <div class="hero-wash hero-wash-two"></div>
-      <div class="hero-grid">
+      <div class="hero-deco hero-deco-a" aria-hidden="true"></div>
+      <div class="hero-deco hero-deco-b" aria-hidden="true"></div>
+      <div class="hero-word" aria-hidden="true">ROOMMATE</div>
+
+      <div class="hero-inner">
         <div class="hero-copy reveal">
-          <p class="eyebrow">同居生活コミュニケーションADV</p>
-          <h1 id="hero-title" class="hero-logo">
+          <p class="eyebrow"><span></span> 同居生活コミュニケーションADV</p>
+          <h1 id="hero-title" class="hero-title">
             <span>ROOMMATE</span>
             <strong>PHONE</strong>
             <small>～ 一ノ瀬めい ～</small>
           </h1>
           <p class="hero-catch">一緒に暮らした時間は、<br><em>いつか思い出になる。</em></p>
-          <p class="hero-lead">
-            朝の挨拶も、何気ない会話も、帰宅を待つ時間も。<br>
-            スマートフォンの向こうで、めいとの毎日が続いていく。
-          </p>
+          <p class="hero-lead">朝の挨拶も、何気ない会話も、帰宅を待つ時間も。<br>スマートフォンを開くたび、めいとの暮らしが少しずつ続いていく。</p>
+
           <div class="hero-actions">
-            <a class="button button-primary" href="#concept">作品を知る</a>
-            <a class="button button-ghost" href="#product">製品情報</a>
+            <a class="button button-primary" href="#concept">作品を知る <span>→</span></a>
+            <a class="button button-sub" href="#screen">ゲーム画面を見る</a>
           </div>
-          <ul class="hero-facts" aria-label="作品の特徴">
-            <li><strong>DAILY</strong><span>LIFE</span></li>
-            <li><strong>REAL</strong><span>TIME</span></li>
-            <li><strong>SHORT</strong><span>PLAY</span></li>
-          </ul>
+
+          <div class="release-pill">
+            <span>RELEASE PLAN</span>
+            <b>2027年8月 夏コミ予定</b>
+          </div>
         </div>
 
-        <div class="hero-visual reveal" aria-label="ゲーム画面をイメージしたスマートフォン">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="phone-shell">
-            <div class="phone-speaker"></div>
-            <div class="phone-screen">
-              <div class="screen-sky">
-                <span class="sun"></span>
-                <span class="cloud cloud-one"></span>
-                <span class="cloud cloud-two"></span>
-              </div>
-              <div class="screen-room">
-                <div class="window-light"></div>
-                <div class="sofa"></div>
-                <div class="plant"><i></i><i></i><i></i></div>
-              </div>
-              <div class="day-card">
-                <span>ROOMMATE LIFE</span>
-                <strong>DAY 01</strong>
-                <small>07:30 / MORNING</small>
-              </div>
-              <div class="message-card">
-                <span class="message-name">MEI</span>
-                <p>おはようございます、<br>主人公さん。</p>
-              </div>
-              <div class="phone-nav" aria-hidden="true">
-                <span class="active">HOME</span><span>SNS</span><span>PROFILE</span>
-              </div>
-            </div>
+        <div class="hero-visual reveal" aria-label="一ノ瀬めいと実際のゲーム画面">
+          <div class="hero-orbit orbit-a" aria-hidden="true"></div>
+          <div class="hero-orbit orbit-b" aria-hidden="true"></div>
+
+          <figure class="hero-mei">
+            <img src="assets/character-mei.jpg" alt="一ノ瀬めいのキャラクターイメージ" width="1216" height="1632">
+            <figcaption><span>MAIN CHARACTER</span><b>MEI</b></figcaption>
+          </figure>
+
+          <figure class="hero-phone">
+            <span class="phone-notch" aria-hidden="true"></span>
+            <img src="assets/screenshot-gameplay.jpg" alt="キッチンで一ノ瀬めいと会話している開発中のゲーム画面" width="720" height="1640">
+          </figure>
+
+          <div class="hero-card">
+            <small>DAILY LIFE</small>
+            <strong>少し話して、<br>また次の時間に。</strong>
           </div>
-          <span class="petal petal-one"></span>
-          <span class="petal petal-two"></span>
-          <span class="petal petal-three"></span>
-          <p class="visual-note">Development screen image</p>
         </div>
       </div>
       <a class="scroll-cue" href="#concept"><span>SCROLL</span><i></i></a>
     </section>
 
+    <section class="feature-ticker" aria-label="作品の特徴">
+      <div class="ticker-track">
+        <span>REAL TIME</span><i>✦</i><span>DAILY LIFE</span><i>✦</i><span>SHORT PLAY</span><i>✦</i><span>SNS MESSAGE</span><i>✦</i><span>MEMORY</span><i>✦</i><span>ROOMMATE</span><i>✦</i>
+        <span>REAL TIME</span><i>✦</i><span>DAILY LIFE</span><i>✦</i><span>SHORT PLAY</span><i>✦</i><span>SNS MESSAGE</span><i>✦</i><span>MEMORY</span><i>✦</i><span>ROOMMATE</span>
+      </div>
+    </section>
+
     <section class="section concept" id="concept" aria-labelledby="concept-title">
-      <div class="section-inner narrow">
-        <p class="section-index reveal">01 / CONCEPT</p>
-        <h2 id="concept-title" class="section-title reveal">
-          大きな出来事だけが、<br>
-          思い出になるわけじゃない。
-        </h2>
-        <div class="concept-copy reveal">
-          <p>
-            『ROOMMATE PHONE ～一ノ瀬めい～』は、スマートフォンを短時間開き、
-            同じ家で暮らすめいと少しずつ言葉を交わしていくゲームです。
-          </p>
-          <p>
-            いつもの挨拶。学校であったこと。部屋に残る気配。
-            何気ない日々を積み重ねた先で、この同居生活は、あなただけの記憶になります。
-          </p>
-          <p class="concept-homage">
-            本作は、セガサターン用ゲーム『ROOMMATE ～井上涼子～』への敬意を込めて制作しているオマージュ作品です。
-            「ゲームの中の人物と同じ時間を過ごす」という体験を、現代のスマートフォン向けに再構成しています。
-          </p>
-          <p class="concept-disclaimer">
-            ※本作は個人制作による作品であり、同作および関係各社とは一切関係ありません。
-          </p>
+      <div class="section-inner concept-grid">
+        <div class="concept-heading reveal">
+          <p class="section-index">01 / CONCEPT</p>
+          <h2 id="concept-title" class="section-title">大きな出来事だけが、<br>思い出になるわけじゃない。</h2>
+          <p class="section-english">A little conversation becomes a memory.</p>
         </div>
-        <div class="concept-line" aria-hidden="true"><span></span></div>
+        <div class="concept-body reveal">
+          <p class="lead-copy">『ROOMMATE PHONE ～一ノ瀬めい～』は、スマートフォンを短時間開き、同じ家で暮らすめいと少しずつ言葉を交わしていくゲームです。</p>
+          <p>いつもの挨拶。学校であったこと。部屋に残る気配。何気ない日々を積み重ねた先で、この同居生活は、あなただけの記憶になります。</p>
+
+          <div class="concept-cards">
+            <article><b>01</b><h3>短い時間を重ねる</h3><p>一度に長く遊ぶのではなく、数分の起動を何度も積み重ねていきます。</p></article>
+            <article><b>02</b><h3>現実の時間につながる</h3><p>朝・昼・夕方・夜。開いた時間によって、家の空気や会話が変わります。</p></article>
+            <article><b>03</b><h3>離れていても続く</h3><p>学校や外出中のめいから、SNSメッセージが届くことがあります。</p></article>
+          </div>
+
+          <aside class="homage-box">
+            <strong>ABOUT HOMAGE</strong>
+            <p>本作は、セガサターン用ゲーム『ROOMMATE ～井上涼子～』への敬意を込めて制作しているオマージュ作品です。「ゲームの中の人物と同じ時間を過ごす」という体験を、現代のスマートフォン向けに再構成しています。</p>
+            <small>※本作は個人制作による作品であり、同作および関係各社とは一切関係ありません。</small>
+          </aside>
+        </div>
       </div>
     </section>
 
     <section class="section story" id="story" aria-labelledby="story-title">
       <div class="section-inner story-grid">
-        <div class="story-heading reveal">
+        <div class="story-copy reveal">
           <p class="section-index">02 / STORY</p>
           <h2 id="story-title" class="section-title">ひとつ屋根の下、<br>ふたりの時間。</h2>
+          <p>ある日から始まった、一ノ瀬めいとの同居生活。明るく、しっかり者の彼女と過ごす毎日は、驚くほど穏やかに流れていきます。</p>
+          <p>けれど、その生活には終わりの日が決まっていました。近づいていく別れを前に、ふたりは何を話し、何を残すのか。</p>
+          <blockquote>「今日のことも、覚えていてくれますか？」</blockquote>
         </div>
-        <div class="story-copy reveal">
-          <p>
-            ある日から始まった、一ノ瀬めいとの同居生活。
-            明るく、しっかり者の彼女と過ごす毎日は、驚くほど穏やかに流れていきます。
-          </p>
-          <p>
-            けれど、その生活には終わりの日が決まっていました。
-            近づいていく別れを前に、ふたりは何を話し、何を残すのか。
-          </p>
-          <blockquote>
-            <span>「今日のことも、覚えていてくれますか？」</span>
-          </blockquote>
+        <div class="story-phone-stack reveal" aria-label="同居生活のゲーム画面">
+          <figure class="story-shot shot-front"><img src="assets/screenshot-homecoming.jpg" alt="玄関でめいが帰宅を迎えてくれるゲーム画面" loading="lazy" width="674" height="1536"></figure>
+          <figure class="story-shot shot-back"><img src="assets/screenshot-sns.jpg" alt="一ノ瀬めいから届いたSNSメッセージ画面" loading="lazy" width="674" height="1536"></figure>
+          <div class="story-note"><small>DAILY MOMENTS</small><b>「おかえりなさい」も、<br>届いたメッセージも。</b></div>
         </div>
+      </div>
+    </section>
+
+    <section class="section world" id="world" aria-labelledby="world-title">
+      <div class="section-inner world-grid">
+        <div class="world-copy reveal">
+          <p class="section-index">03 / WORLD</p>
+          <h2 id="world-title" class="section-title">めいと主人公が暮らす、<br>いつもの街。</h2>
+          <p class="world-lead">学校へ向かう朝、駅前の寄り道、買い物帰りの道。ROOMMATE PHONEの舞台は、何気ない毎日が積み重なる住宅街です。</p>
+          <p>主人公の家を起点に、最寄り駅、スーパー、商店街、公園、学校など、ふたりの生活圏がひとつの街としてゆるやかにつながっています。</p>
+
+          <div class="world-points">
+            <article><b>HOME</b><span>主人公の家から始まる同居生活</span></article>
+            <article><b>STATION</b><span>駅前商店街や買い物先へつながる日常の動線</span></article>
+            <article><b>SCHOOL</b><span>めいの通学先や放課後の時間も、この街の一部</span></article>
+          </div>
+
+          <p class="world-note">※舞台マップは位置関係のイメージ図です。開発に伴い、表現や細部は変更になる場合があります。</p>
+        </div>
+
+        <figure class="world-map reveal">
+          <img src="assets/town-map.jpg" alt="ROOMMATE PHONEの舞台マップ初期案。主人公の家、最寄り駅、学校、スーパー、公園などが描かれている" loading="lazy" width="1400" height="990">
+          <figcaption>舞台マップ（初期案） / ふたりの日常がつながる街</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="night-scene" aria-labelledby="night-title">
+      <img class="night-bg" src="assets/balcony-night.webp" alt="月が見える夜のバルコニー背景" loading="lazy" width="1024" height="1536">
+      <div class="night-overlay" aria-hidden="true"></div>
+      <div class="night-inner reveal">
+        <p class="night-index">NIGHT / BALCONY</p>
+        <h2 id="night-title">何でもない夜も、<br>ふたりの時間になる。</h2>
+        <p>月を眺めたり、少しだけ話したり。時間帯によって変わる家の空気も、同居生活の一部です。</p>
+        <small>※開発中の背景イメージです。</small>
       </div>
     </section>
 
     <section class="section characters" id="character" aria-labelledby="character-title">
       <div class="section-inner">
-        <p class="section-index reveal">03 / CHARACTER</p>
-        <h2 id="character-title" class="section-title reveal">この家で出会う人たち</h2>
-        <p class="characters-note reveal">※掲載しているキャラクター画像はイメージです。</p>
+        <div class="section-head reveal">
+          <p class="section-index">04 / CHARACTER</p>
+          <h2 id="character-title" class="section-title">この家で出会う人たち</h2>
+          <p class="muted-note">※掲載しているキャラクター画像はイメージです。</p>
+        </div>
 
         <article class="character-card character-mei reveal">
           <div class="character-visual">
-            <span class="character-number">01</span>
+            <span class="character-back" aria-hidden="true">MEI</span>
             <img src="assets/character-mei.jpg" alt="一ノ瀬めいのキャラクターイメージ" loading="lazy" width="1216" height="1632">
-            <span class="character-image-name" aria-hidden="true">MEI</span>
           </div>
-          <div class="character-profile">
-            <p class="character-role">ROOMMATE</p>
+          <div class="character-info">
+            <p class="character-role">ROOMMATE / 01</p>
             <h3>一ノ瀬 めい <span>Ichinose Mei</span></h3>
             <p class="character-data">16–17歳 / 都立橘中央高校 / テニス部</p>
-            <p>
-              明るくけなげで、家事も得意な同居人。
-              少し照れ屋で強がりなところもあるが、周囲を思いやる優しさを持っている。
-              読書と散歩、ハーブ栽培が好き。
-            </p>
-            <p class="character-voice">「今日も一日、頑張りましょうね」</p>
+            <p>明るくけなげで、家事も得意な同居人。少し照れ屋で強がりなところもあるが、周囲を思いやる優しさを持っている。読書と散歩、ハーブ栽培が好き。</p>
+            <p class="character-quote">「今日も一日、頑張りましょうね」</p>
           </div>
         </article>
 
         <article class="character-card character-rio reveal">
-          <div class="character-profile">
-            <p class="character-role">BEST FRIEND</p>
+          <div class="character-info">
+            <p class="character-role">BEST FRIEND / 02</p>
             <h3>中川 りお <span>Nakagawa Rio</span></h3>
             <p class="character-data">16–17歳 / 都立橘中央高校 / テニス部</p>
-            <p>
-              めいの親友で、同じテニス部に所属する少女。
-              率直な物言いの奥に友人への強い思いやりがあり、ふたりの関係を近くから見守る。
-            </p>
-            <p class="character-voice">「めいのこと、ちゃんと見ててあげてよね」</p>
+            <p>めいの親友で、同じテニス部に所属する少女。率直な物言いの奥に友人への強い思いやりがあり、ふたりの関係を近くから見守る。</p>
+            <p class="character-quote">「めいのこと、ちゃんと見ててあげてよね」</p>
           </div>
           <div class="character-visual">
-            <span class="character-number">02</span>
+            <span class="character-back" aria-hidden="true">RIO</span>
             <img src="assets/character-rio.png" alt="中川りおのキャラクターイメージ" loading="lazy" width="796" height="1975">
-            <span class="character-image-name" aria-hidden="true">RIO</span>
           </div>
         </article>
       </div>
@@ -202,38 +214,50 @@
 
     <section class="section system" id="system" aria-labelledby="system-title">
       <div class="section-inner">
-        <p class="section-index reveal">04 / SYSTEM</p>
-        <h2 id="system-title" class="section-title reveal">毎日に寄り添うゲームシステム</h2>
-        <div class="system-grid">
-          <article class="system-card reveal">
-            <span class="system-no">01</span>
-            <h3>現実の時間とつながる</h3>
-            <p>朝・昼・夕方・夜。スマートフォンを開いた時間によって、家の空気や会話が変化します。</p>
-          </article>
-          <article class="system-card reveal">
-            <span class="system-no">02</span>
-            <h3>短い会話の積み重ね</h3>
-            <p>一度に長く遊ぶ必要はありません。少し話して、また次の時間に会いに行く生活型の進行です。</p>
-          </article>
-          <article class="system-card reveal">
-            <span class="system-no">03</span>
-            <h3>SNSに届く言葉</h3>
-            <p>離れている時間にもメッセージが届くことがあります。日々の出来事が、ふたりの距離をつないでいきます。</p>
-          </article>
-          <article class="system-card reveal">
-            <span class="system-no">04</span>
-            <h3>選んだ言葉が残る</h3>
-            <p>会話の選択や積み重ねた感情によって、彼女の反応と物語の見え方が少しずつ変わります。</p>
-          </article>
+        <div class="system-head reveal">
+          <div>
+            <p class="section-index">05 / SYSTEM</p>
+            <h2 id="system-title" class="section-title">毎日に寄り添う<br>ゲームシステム</h2>
+          </div>
+          <p>派手な攻略ではなく、同じ家で過ごす時間そのものを遊びにする。</p>
+        </div>
+
+        <div class="system-showcase reveal">
+          <div class="system-copy">
+            <span class="system-number">01</span>
+            <small>MOVE AROUND THE HOUSE</small>
+            <h3>家の中を歩いて、<br>めいのいる場所へ。</h3>
+            <p>玄関、リビング、ダイニング、キッチン、バルコニー。時間によって変わるめいの居場所を訪ねます。</p>
+          </div>
+          <figure><img src="assets/screenshot-location.jpg" alt="家の中の場所を選択する画面" loading="lazy" width="720" height="1640"></figure>
+        </div>
+
+        <div class="system-showcase reverse reveal">
+          <div class="system-copy">
+            <span class="system-number">02</span>
+            <small>KNOW HER LITTLE BY LITTLE</small>
+            <h3>会話の積み重ねで、<br>彼女を少しずつ知る。</h3>
+            <p>日々の交流の中で知ったことがプロフィールにも増えていきます。選んだ言葉や感情の積み重ねで、反応も少しずつ変わります。</p>
+          </div>
+          <figure><img src="assets/screenshot-profile.jpg" alt="一ノ瀬めいのプロフィール画面" loading="lazy" width="720" height="1640"></figure>
+        </div>
+
+        <div class="system-cards">
+          <article class="reveal"><b>03</b><span>REAL TIME</span><h3>朝・昼・夕方・夜</h3><p>開いた時間によって家の空気や会話が変化します。</p></article>
+          <article class="reveal"><b>04</b><span>SNS</span><h3>離れている時間にも</h3><p>学校や外出中のめいからメッセージが届くことがあります。</p></article>
+          <article class="reveal"><b>05</b><span>SHORT PLAY</span><h3>数分ずつの日常</h3><p>長時間プレイではなく、短い起動を何度も重ねていきます。</p></article>
         </div>
       </div>
     </section>
 
-    <section class="section screens" aria-labelledby="screens-title">
+    <section class="section screens" id="screen" aria-labelledby="screen-title">
       <div class="section-inner">
-        <p class="section-index reveal">05 / SCREEN</p>
-        <h2 id="screens-title" class="section-title reveal">スマートフォンの中の同居生活</h2>
-        <p class="screens-note reveal">実際のゲーム画面です。画面・素材は開発中のもので、完成版では変更される場合があります。画像をタップすると拡大できます。</p>
+        <div class="section-head reveal">
+          <p class="section-index">06 / SCREEN</p>
+          <h2 id="screen-title" class="section-title">スマートフォンの中の同居生活</h2>
+          <p class="muted-note">実際のゲーム画面です。画面・素材は開発中のもので、完成版では変更される場合があります。画像をタップすると拡大できます。</p>
+        </div>
+
         <div class="screen-grid">
           <button class="screen-shot reveal" type="button" data-image="assets/screenshot-title.jpg" data-caption="タイトル画面">
             <span class="shot-image"><img src="assets/screenshot-title.jpg" alt="ROOMMATE PHONEのタイトル画面" loading="lazy" width="720" height="1640"></span>
@@ -251,6 +275,14 @@
             <span class="shot-image"><img src="assets/screenshot-profile.jpg" alt="一ノ瀬めいのプロフィール画面" loading="lazy" width="720" height="1640"></span>
             <span class="shot-caption"><b>04</b><span>PROFILE</span><strong>プロフィール</strong></span>
           </button>
+          <button class="screen-shot reveal" type="button" data-image="assets/screenshot-sns.jpg" data-caption="外出中のめいから届くSNSメッセージ">
+            <span class="shot-image"><img src="assets/screenshot-sns.jpg" alt="一ノ瀬めいから届いたSNSメッセージ画面" loading="lazy" width="674" height="1536"></span>
+            <span class="shot-caption"><b>05</b><span>SNS</span><strong>届くメッセージ</strong></span>
+          </button>
+          <button class="screen-shot reveal" type="button" data-image="assets/screenshot-homecoming.jpg" data-caption="玄関で迎えてくれるめい">
+            <span class="shot-image"><img src="assets/screenshot-homecoming.jpg" alt="玄関でめいが帰宅を迎えてくれるゲーム画面" loading="lazy" width="674" height="1536"></span>
+            <span class="shot-caption"><b>06</b><span>HOMECOMING</span><strong>おかえりなさい</strong></span>
+          </button>
         </div>
       </div>
     </section>
@@ -261,32 +293,14 @@
       <p></p>
     </dialog>
 
-    <section class="section news" aria-labelledby="news-title">
-      <div class="section-inner news-grid">
-        <div class="reveal">
-          <p class="section-index">06 / NEWS</p>
-          <h2 id="news-title" class="section-title">開発のお知らせ</h2>
-        </div>
-        <div class="news-list reveal">
-          <article>
-            <time datetime="2026-09-27">2026.09.27</time>
-            <p><span>WEB</span>『ROOMMATE PHONE ～一ノ瀬めい～』公式サイトを公開しました。</p>
-          </article>
-          <article>
-            <time datetime="2026-09-20">2026.09.20</time>
-            <p><span>DEV</span>ゲーム本編 Ver.0.9 に到達しました。</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section product" id="product" aria-labelledby="product-title">
-      <div class="section-inner product-grid">
-        <div class="product-heading reveal">
+    <section class="section info" id="product" aria-labelledby="product-title">
+      <div class="section-inner info-grid">
+        <div class="product-block reveal">
           <p class="section-index">07 / PRODUCT</p>
           <h2 id="product-title" class="section-title">製品情報</h2>
-          <p>詳細は決まり次第、このサイトでお知らせします。</p>
+          <div class="release-badge"><small>PLANNED</small><strong>2027<br>SUMMER</strong><span>夏コミ予定</span></div>
         </div>
+
         <dl class="product-table reveal">
           <div><dt>タイトル</dt><dd>ROOMMATE PHONE ～一ノ瀬めい～</dd></div>
           <div><dt>ジャンル</dt><dd>同居生活コミュニケーションADV</dd></div>
@@ -296,25 +310,34 @@
           <div><dt>価格</dt><dd>未定</dd></div>
           <div><dt>企画・制作</dt><dd>Calm Note</dd></div>
         </dl>
+
+        <div class="news-block reveal">
+          <p class="section-index">08 / NEWS</p>
+          <h2 class="news-title">開発のお知らせ</h2>
+          <div class="news-list">
+            <article><time datetime="2026-10-04">2026.10.04</time><p><span>WEB</span>公式サイトを再構成。舞台マップと世界観セクションを追加しました。</p></article>
+            <article><time datetime="2026-09-27">2026.09.27</time><p><span>WEB</span>『ROOMMATE PHONE ～一ノ瀬めい～』公式サイトを公開しました。</p></article>
+            <article><time datetime="2026-09-20">2026.09.20</time><p><span>DEV</span>ゲーム本編 Ver.0.9 に到達しました。</p></article>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="closing" aria-label="メッセージ">
+    <section class="closing" aria-label="作品メッセージ">
+      <span class="closing-word" aria-hidden="true">MEMORY</span>
       <div class="closing-inner reveal">
         <p>一緒に過ごした時間の先にも、<br>思い出は残り続ける。</p>
+        <small>ROOMMATE PHONE ～一ノ瀬めい～</small>
         <a href="#top">PAGE TOP <span>↑</span></a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div>
-      <p class="footer-logo">ROOMMATE <strong>PHONE</strong></p>
-      <p class="footer-note">このサイトに掲載されている画面・仕様は開発中のものです。</p>
-    </div>
+    <div><p class="footer-logo">ROOMMATE <strong>PHONE</strong></p><p class="footer-note">このサイトに掲載されている画面・仕様は開発中のものです。</p></div>
     <p class="copyright">© Calm Note / ROOMMATE PHONE Project</p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=9"></script>
 </body>
 </html>

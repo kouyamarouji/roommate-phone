@@ -1,27 +1,31 @@
-ROOMMATE PHONE 公式サイト 初稿
+ROOMMATE PHONE 公式サイト 再構成版
 ================================
 
-【GitHubへのアップロード方法】
+【内容】
+index.html
+style.css
+script.js
+favicon.svg
+assets/
 
-1. このZIPファイルをWindows上で展開します。
-2. GitHubの「kouyamarouji/roommate-phone」リポジトリを開きます。
-3. 「Add file」→「Upload files」を押します。
-4. 展開したフォルダーの中にある次の4ファイルとassetsフォルダーをアップロードします。
+【今回の再構成】
+- ファーストビューを「めい＋実ゲーム画面」中心に再設計
+- SNSと「おかえりなさい」画面をストーリー紹介にも使用
+- 夜のバルコニー背景を大きな世界観セクションとして追加
+- SCREENを6枚構成に整理
+- Character / System / Product / Newsの情報階層を再整理
+- PC / スマートフォン両対応
+- 画像拡大ライトボックス、スクロール表示演出、モバイルメニューを維持
 
-   index.html
-   style.css
-   script.js
-   favicon.svg
-   assetsフォルダー
+【GitHub Pagesへの反映】
+このフォルダの中身をリポジトリ直下へアップロードしてください。
+index.html がリポジトリの一番上に見える状態が正解です。
 
-5. 画面下部の「Commit changes」を押します。
-6. 数分待ってから、次のURLを開きます。
+※キャラクター画像・ゲーム画面は開発中素材です。正式素材完成後に assets 内を差し替えられます。
 
-   https://kouyamarouji.github.io/roommate-phone/
 
-【注意】
-
-- roommate-phone-siteフォルダー自体ではなく、中にある4ファイルとassetsフォルダーをアップロードしてください。
-- index.htmlがリポジトリの一番上に見える状態が正解です。
-- キャラクター画像は正式素材が完成したあとで差し替える想定です。
-- 発売日、価格、対応環境などは現在「未定」「予定」としています。
+2026-10-04 追加更新
+- 舞台マップ（town-map.jpg）を assets に追加
+- World / 舞台 セクションを追加
+- ナビゲーションに World を追加
+- セクション番号と NEWS を更新
