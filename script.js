@@ -43,3 +43,7 @@ $('.map').onclick=()=>zoom([['assets/town-map.jpg','ふたりが暮らす街']],
 function openNews(){if(location.hash==='#life') $('#life').open=true}
 window.addEventListener('hashchange',openNews);openNews();
 $('.news a[href="#life"]').addEventListener('click',()=>{$('#life').open=true});
+
+// Pause other clips if another gameplay video is started.
+const movies=all('.movie-card video');
+movies.forEach(movie=>movie.addEventListener('play',()=>movies.forEach(other=>{if(other!==movie)other.pause()})));
