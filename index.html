@@ -21,7 +21,7 @@
 <meta name="twitter:description" content="一緒に暮らした時間は、いつか思い出になる。Android向け同居生活コミュニケーションADV。2027年8月 夏コミ頒布予定。">
 <meta name="twitter:image" content="https://kouyamarouji.github.io/roommate-phone/assets/ogp-roommate-phone.jpg">
 <meta name="twitter:image:alt" content="ROOMMATE PHONE ～一ノ瀬めい～。クッションを抱くめいとキャッチコピー、Android向け・2027年8月夏コミ頒布予定。">
-<meta name="theme-color" content="#fffaf9"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css?v=313"><script defer src="script.js?v=312"></script>
+<meta name="theme-color" content="#fffaf9"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css?v=314"><script defer src="script.js?v=314"></script>
 </head>
 <body id="top">
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -65,7 +65,14 @@
  </div>
  </div>
 </section>
-<section id="news" class="wrap news"><h2>News</h2><div><a href="#movie"><time datetime="2026-12-20">2026.12.20</time>プレイ動画を公開しました。</a>
+<section id="daily-note" class="wrap daily-note" aria-label="今日のめいからのひとこと">
+  <div class="daily-date"><span id="daily-date">今日のひとこと</span><strong id="daily-clock"></strong><span id="daily-mode">現在の時間帯</span><button type="button" id="live-time" hidden>現在の時刻に戻す</button></div>
+  <div class="daily-message"><p class="daily-name">一ノ瀬めいからのひとこと</p><p id="daily-text" aria-live="polite">今日も、良い一日になりますように。</p><p class="daily-caption">公式サイト限定・毎日変わるメッセージ</p></div>
+  <button class="daily-spark" type="button" aria-label="小さな飾りを調べる" aria-expanded="false" aria-controls="secret-note">✧</button>
+  <div id="secret-note" class="secret-note" hidden><p>「あっ、見つけました？　ちょっとしたおまけです。ふふっ。」</p><small>公式サイト限定の小さなメッセージ</small></div>
+</section>
+<section id="news" class="wrap news"><h2>News</h2><div><a href="#daily-note"><time datetime="2026-12-20">2026.12.20</time>今日のひとこと・チャット体験をリニューアルしました。</a>
+<a href="#movie"><time datetime="2026-12-20">2026.12.20</time>プレイ動画を公開しました。</a>
 <a href="staff.html"><time datetime="2026-12-20">2026.12.20</time>スタッフ紹介ページを公開しました。</a>
 <details><summary>これまでのお知らせ</summary>
 <a href="#mei-alive"><time>2026.12.19</time>MEI ALIVE 3.1　昼のチャットの続きは、帰ってから。</a>
@@ -75,7 +82,7 @@
 <a href="#world"><time>2026.10.04</time>舞台マップと世界観を公開</a>
 <p><time>2026.09.27</time>公式サイトを公開しました。</p><p><time>2026.09.20</time>ゲーム本編 Ver.0.9 に到達しました。</p></details></div></section>
 <aside class="wrap follow-strip" aria-label="Xで最新情報をチェック">
-<div><h2>開発の最新情報はXで</h2><p>制作進捗やプレイ動画、頒布情報を発信中。</p></div>
+<div><h2>開発の最新情報はXで</h2><p>制作進捗やプレイ動画、頒布情報を発信中。 <a class="follow-log" href="#devlog">開発の歩みはこちら</a>。</p></div>
 <a class="btn x-follow" href="https://x.com/Fyo____ller__q" target="_blank" rel="noopener noreferrer">Xでフォローする <span aria-hidden="true">↗</span></a>
 </aside>
 <section id="story" class="wrap section duo"><div id="concept">
@@ -88,9 +95,9 @@
 </section>
 <section id="character" class="wash"><div class="wrap section"><p class="tag">Characters</p><h2>めいと、親友のりお</h2>
 <div class="people">
-<article><div class="portrait"><img loading="lazy" src="assets/character-mei.jpg" alt="一ノ瀬めい"></div><div><small>MEI ICHINOSE</small><h3>一ノ瀬 めい</h3><p>都立橘中央高校・テニス部</p><blockquote>「コートに立ったら、やっぱり勝ちたいです、私。」</blockquote><p>料理が得意で、読書と散歩が好き。負けず嫌いで、つい一人で頑張りすぎてしまうことも。気持ちを切り替えたいときは、自分で育てたハーブをお茶に。</p></div></article>
-<article><div class="portrait"><img loading="lazy" src="assets/character-rio.png" alt="中川りお"></div><div><small>RIO NAKAGAWA</small><h3>中川 りお</h3><p>都立橘中央高校・テニス部</p><blockquote>「あたしも、めいからいろいろ聞いてますよ。ね、めい？」</blockquote><p>めいの親友。思いついたらすぐ行動、困ったときは「めいー、たすけてー！」。人に見せないところで練習を重ねる努力家で、細かい針仕事もお手のもの。</p></div></article>
-</div><p class="note">キャラクター画像はイメージです。</p></div></section>
+<article><div class="portrait"><img loading="lazy" src="assets/character-mei.jpg" alt="一ノ瀬めい"></div><div><small>MEI ICHINOSE</small><h3>一ノ瀬 めい</h3><p>都立橘中央高校・テニス部</p><blockquote>「コートに立ったら、やっぱり勝ちたいです、私。」</blockquote><p>ある日、あなたと一緒に暮らすことになった女の子。どんな一面を見せてくれるのかは、日々の会話の中で。</p></div></article>
+<article><div class="portrait"><img loading="lazy" src="assets/character-rio.png" alt="中川りお"></div><div><small>RIO NAKAGAWA</small><h3>中川 りお</h3><p>都立橘中央高校・テニス部</p><blockquote>「あたしも、めいからいろいろ聞いてますよ。ね、めい？」</blockquote><p>めいの親友。ふたりの何気ない日常にも、ときどき顔を出すことがあります。</p></div></article>
+</div><p class="note">キャラクター画像はイメージです。ふたりのことは、ゲームの中で少しずつ知っていくことができます。</p></div></section>
 <section id="system" class="wrap section"><p class="tag">How to play</p><h2>めいと過ごす、ある一日</h2>
 <div class="day"><article><small>朝　玄関</small><h3>「いってきます！」</h3><p>朝の支度を終えためいを玄関でお見送り。休日には、いつもよりゆっくり朝食を。</p></article><article><small>昼　学校</small><h3>「今、お昼休みです」</h3><p>アプリを閉じている間にも、めいからお知らせが届くことがあります。通知には端末の許可が必要です。</p></article><article><small>夕方　リビング</small><h3>「あの話、覚えてます？」</h3><p>部活や買い物から帰ってきためいに会いに行くと、昼休みに交わした言葉が話題になることも。</p></article><article><small>夜　バルコニー</small><h3>「また明日、ですね」</h3><p>夜風にあたりながら少しおしゃべり。仲良くなるにつれて、めいから話しかけてくれることもあります。</p></article></div>
 <details class="more" id="life"><summary>MEI ALIVE 2.4　ふたりの暮らしに生まれる、小さな変化</summary>
@@ -98,13 +105,20 @@
 <p>ハーブティーを褒めた数日後。キッチンで時間を計っているめいに聞くと、あの日と同じ味になるまで何度か淹れてみたそうです。</p>
 <p>砂糖を探して引き出しを全部開けていためいが、今では計量スプーンも迷わず取れるように。いつから探さなくなったのか、本人も覚えていないようです。</p></details>
 <details class="more"><summary>季節の変化や、思い出の振り返りについて</summary><p>曜日や季節、学校の予定によって、めいの居場所や装いが変わります。玄関、キッチン、ダイニングなど、家の中を移動してみてください。</p><p>会話を重ねると、めいの気持ちや反応にも変化が生まれます。知ったことはプロフィールに、ふたりで経験した出来事は思い出に残ります。</p></details>
+<div class="life-links" aria-label="生活システムの特徴">
+<article><h3>現実の時間と連動</h3><p>いつアプリを開くかによって、出会える会話や場面が変わります。</p></article>
+<article><h3>言葉を覚えている</h3><p>チャットや何気ない会話が、あとで話題になることも。日々の積み重ねが暮らしに変化を生みます。</p></article>
+<article><h3>少しずつ知っていく</h3><p>会話を通じてプロフィールを解禁。思い出も、実際に経験してから振り返れます。</p></article>
+</div>
 </section>
 <section id="chat-demo" class="wash"><div class="wrap section duo">
-<div id="mei-alive"><p class="tag">MEI ALIVE 3.1</p><h2>チャットの続きは、<br>帰ってから。</h2><p>昼休みや放課後に交わした一言を、めいが覚えていたら。返信をひとつ選んで、家で交わす会話まで体験してみてください。</p>
+<div id="mei-alive"><p class="tag">MEI ALIVE 3.1</p><h2>チャットの続きは、<br>帰ってから。</h2><p>昼休みや放課後に交わした一言を、めいが覚えていたら。6つの話題から好きなものを選んで、めいに返信してみましょう。昼に交わした言葉が、夕方の会話でどう変化するかを体験できます。</p>
 <p>ゲームでは、学校や部活の都合で返事が遅くなることも。返信するかどうかは自由です。返信そのものは好感度や物語の分岐に影響しません。</p>
-<p class="note">公式サイト用の会話例です。実際のゲームとは画面・台詞・返信までの時間が異なります。音声はありません。</p></div>
-<div class="phone"><div class="tabs" role="group" aria-label="チャットの話題"><button aria-pressed="true">読書</button><button aria-pressed="false">部活</button><button aria-pressed="false">お昼</button></div>
-<div class="thread" aria-live="polite"></div><div class="choices"></div><button class="reset">最初からやり直す</button></div>
+<p class="note">公式サイト限定の会話体験です。本編のシナリオ・プロフィール・好感度とは連動しません。実際のゲームとは画面・台詞・返信までの時間が異なります。音声はありません。</p></div>
+<div class="phone"><div class="phone-heading"><div class="phone-avatar" aria-hidden="true">めい</div><div><strong>一ノ瀬 めい</strong><p id="chat-today">今日のお題</p></div></div>
+<div class="tabs" role="group" aria-label="チャットの話題"><button type="button" aria-pressed="true">朝</button><button type="button" aria-pressed="false">空</button><button type="button" aria-pressed="false">お昼</button><button type="button" aria-pressed="false">休憩</button><button type="button" aria-pressed="false">帰り道</button><button type="button" aria-pressed="false">夕食</button></div>
+<p id="chat-stage" class="chat-stage">昼のチャット</p>
+<div class="thread" role="log" aria-live="polite" aria-relevant="additions text"></div><div class="choices"></div><button type="button" class="reset">最初からやり直す</button></div>
 </div></section>
 <section id="movie" class="wrap section"><p class="tag">Gameplay Movies</p><h2>めいと暮らす、日常のひとコマ</h2>
 <p>何気ないおしゃべりや家の中での移動。開発中のゲームを実際に操作した映像で、同居生活の雰囲気をご覧ください。</p>
@@ -121,6 +135,14 @@
 </section>
 <section id="world" class="wash"><div class="wrap section duo"><div><p class="tag">World</p><h2>ふたりが暮らす街</h2><p>学校へ向かう朝、駅前の寄り道、スーパーからの帰り道。めいとあなたの生活圏が、ひとつの街に広がっています。</p><p class="note">舞台マップは開発中のイメージです。</p></div>
 <button class="map"><img loading="lazy" src="assets/town-map.jpg" alt="舞台マップを拡大する"></button></div></section>
+<section id="devlog" class="wrap section devlog">
+<p class="tag">Development Log</p><h2>開発の歩み</h2><p>制作状況やシステムの改善を、物語のネタバレなしでお伝えします。</p>
+<div class="devlog-list">
+  <article><time datetime="2026-12-20">2026.12.20</time><div><h3>公式サイトと実機確認</h3><p>プレイ動画とスタッフ紹介を公開。Xiaomi・OPPOの計3機種で開発中のアプリの起動を確認しました。</p><a class="line" href="#environment">起動確認済み端末</a></div></article>
+  <article><time datetime="2026-12-19">2026.12.19</time><div><h3>MEI ALIVE 3.1</h3><p>チャットで交わした言葉が、後の会話にもつながるようにシステムを拡張しました。</p><a class="line" href="#chat-demo">サイト限定チャット体験</a></div></article>
+  <article><time datetime="2026-12-17">2026.12.17</time><div><h3>MEI ALIVE 2.4</h3><p>日常の会話や反応に、ふたりで過ごしてきた時間を感じられるような変化を追加しました。</p><a class="line" href="#life">生活システムの紹介</a></div></article>
+</div><a class="btn ghost log-follow" href="https://x.com/Fyo____ller__q" target="_blank" rel="noopener noreferrer">Xで最新の開発情報を見る</a>
+</section>
 <section id="product" class="wrap section duo"><div><p class="tag">Product</p><h2>製品情報</h2><dl>
 <dt>タイトル</dt><dd>ROOMMATE PHONE ～一ノ瀬めい～</dd><dt>ジャンル</dt><dd>同居生活コミュニケーションADV</dd><dt>対応予定</dt><dd>Android（<a class="environment-link" href="#environment" style="text-decoration:underline">動作環境</a>）</dd><dt>年齢区分</dt><dd>全年齢</dd><dt>頒布予定</dt><dd>2027年8月 夏コミ予定</dd><dt>価格</dt><dd>1,000円（予定）</dd><dt>企画・制作</dt><dd>Calm Note</dd></dl></div>
 <div class="faq"><h3>よくあるご質問</h3>
@@ -145,6 +167,6 @@
 </dl><p class="note">※ 開発中のバージョンでの起動確認結果です。快適な動作やすべての機能、すべてのAndroid端末での動作を保証するものではありません。正式な動作環境は完成版での検証後にご案内します。</p></div>
 </div></section>
 </main>
-<footer><a class="brand" href="#top"><img src="favicon.svg" width="38" alt="">ROOMMATE PHONE</a><span>© Calm Note / ROOMMATE PHONE Project</span><div class="footer-links"><a href="https://x.com/Fyo____ller__q" target="_blank" rel="noopener noreferrer">Xで開発情報</a><a href="staff.html">スタッフ紹介</a><a href="#top">ページ上部へ</a></div></footer>
+<footer><a class="brand" href="#top"><img src="favicon.svg" width="38" alt="">ROOMMATE PHONE</a><span>© Calm Note / ROOMMATE PHONE Project</span><div class="footer-links"><a href="https://x.com/Fyo____ller__q" target="_blank" rel="noopener noreferrer">Xで開発情報</a><a href="staff.html">スタッフ紹介</a><a href="#devlog">開発日誌</a><a href="#top">ページ上部へ</a></div></footer>
 <dialog aria-label="画像の拡大表示"><form method="dialog"><button aria-label="閉じる">×</button></form><img alt=""><div><button class="prev">前へ</button><span></span><button class="next">次へ</button></div></dialog>
 </body></html>
