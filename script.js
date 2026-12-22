@@ -55,43 +55,74 @@ spark.onclick=()=>{const show=secret.hidden;secret.hidden=!show;spark.setAttribu
 // All conversations are original examples for this website, not taken from the game.
 const chats=[
 ['10:30　ひと休み','今朝は、ちゃんと出かけられましたか？',
- ['ちょっと慌ただしかったよ。','やっぱり朝は時間が過ぎるのが早いですね。','今朝、慌ただしかったって言ってましたよね。明日は少し余裕があるといいですね。'],
- ['今日はゆっくりできたよ。','それはよかったです。余裕がある朝っていいですね。','今日は朝から余裕があったんですね。夜もゆっくりできるといいですね。']],
+ ['ちょっと慌ただしかったよ。','やっぱり朝は時間が過ぎるのが早いですね。','今朝、慌ただしかったって言ってましたよね。明日は少し余裕があるといいですね。','おはようございます。今朝は私、時計係です。あと十分ありますよ。……あっ、九分になっちゃった！'],
+ ['今日はゆっくりできたよ。','それはよかったです。余裕がある朝っていいですね。','今日は朝から余裕があったんですね。夜もゆっくりできるといいですね。','昨日みたいに、今朝ものんびりできそうですか？　だったら、私の分のトーストも一緒に焼いていいですか？']],
 ['12:05　昼休み','そっちの空は、どんな感じですか？',
- ['いい天気だよ。','そうなんですね。少し窓を開けたくなりますね。','お昼にいい天気だって言ってましたよね。帰り道、なんだか空が明るく見えました。'],
- ['ちょっと曇ってるよ。','そうですか。雨が降らないといいですね。','空が曇ってるって言ってましたから、帰り道に空を見ていたんです。雲って、少しずつ形が変わるんですね。']],
+ ['いい天気だよ。','そうなんですね。少し窓を開けたくなりますね。','お昼にいい天気だって言ってましたよね。帰り道、なんだか空が明るく見えました。','見てください、窓のところ。昨日より青いと思いません？　……朝から空ばっかり見ちゃってます、私。'],
+ ['ちょっと曇ってるよ。','そうですか。雨が降らないといいですね。','空が曇ってるって言ってましたから、帰り道に空を見ていたんです。雲って、少しずつ形が変わるんですね。','昨日の雲、どこ行っちゃったんでしょうね。あ、あの小さいの、昨日の忘れ物かな。']],
 ['12:20　昼休み','お昼ご飯、もう食べましたか？',
- ['うん、もう食べたよ。','よかったです。午後もがんばれそうですね。','お昼、ちゃんと食べたって言ってましたよね。夕食もそろそろにしましょうか。'],
- ['これから食べるところ。','そうなんですね。ゆっくり食べてください。','お昼、あれから食べられました？　忙しかったら、無理しないでくださいね。']],
+ ['うん、もう食べたよ。','よかったです。午後もがんばれそうですね。','お昼、ちゃんと食べたって言ってましたよね。夕食もそろそろにしましょうか。','私、昨日はお昼を食べたあと、ちょっと眠くなっちゃって。今日はお弁当、少なめに……できませんでした。'],
+ ['これから食べるところ。','そうなんですね。ゆっくり食べてください。','お昼、あれから食べられました？　忙しかったら、無理しないでくださいね。','昨日、お昼が遅かったでしょう？　これ、私のお弁当の残りで作ったおにぎりです。よかったら、持っていってください。']],
 ['15:10　ひと休み','今、少しだけ休憩中です。そっちはどうですか？',
- ['自分も休憩してるよ。','ふふっ、一緒ですね。少しだけのんびりしましょう。','今日、ちょうど同じときに休憩してましたよね。ちょっと面白かったです。'],
- ['もうひと頑張りかな。','お疲れさまです。終わったらひと息ついてくださいね。','あのあと、無事に終わりました？　お疲れさまでした。']],
+ ['自分も休憩してるよ。','ふふっ、一緒ですね。少しだけのんびりしましょう。','今日、ちょうど同じときに休憩してましたよね。ちょっと面白かったです。','今日も三時すぎに休憩できそうですか？　昨日みたいに、せーのでお茶にしません？'],
+ ['もうひと頑張りかな。','お疲れさまです。終わったらひと息ついてくださいね。','あのあと、無事に終わりました？　お疲れさまでした。','昨日、もうひと頑張りって言ってたでしょう？　今朝は私がお皿を洗いますから、もう少し座っててください。']],
 ['16:50　帰る前','そろそろ帰る時間です。何か買って帰るもの、ありますか？',
- ['特にないよ。気をつけて帰ってね。','はい、ありがとうございます。','ただいまです。寄り道せずに帰ってきましたよ。'],
- ['自分もそろそろ帰るよ。','そうなんですね。お互い気をつけましょう。','おかえりなさい。ちゃんと無事に帰れましたね。']],
+ ['特にないよ。気をつけて帰ってね。','はい、ありがとうございます。','ただいまです。寄り道せずに帰ってきましたよ。','いってきます！　……あ、今日は私から言おうと思ってたんです。気をつけて、行ってらっしゃい。'],
+ ['自分もそろそろ帰るよ。','そうなんですね。お互い気をつけましょう。','おかえりなさい。ちゃんと無事に帰れましたね。','昨日、帰る時間が一緒でしたよね。今日も同じくらいなら、駅から一緒に歩きませんか？']],
 ['16:15　放課後','今日の夕食、どうしましょうか？',
- ['温かいものがいいな。','いいですね。何にしましょうか。','温かいものがいいって言ってましたよね。じゃあ、そろそろ夕食のことを考えましょうか。'],
- ['一緒に考えよう。','はいっ。帰ってから相談しましょう。','夕食の相談、まだでしたね。今日はどんな気分ですか？']]
+ ['温かいものがいいな。','いいですね。何にしましょうか。','温かいものがいいって言ってましたよね。野菜たっぷりのスープ、もうすぐできますよ。','昨日のスープ、少しだけ残しておいたんです。今、温めますね。パン、浸して食べてみてください。'],
+ ['一緒に考えよう。','はいっ。帰ってから相談しましょう。','夕食の相談、まだでしたね。今日はどんな気分ですか？','今夜の相談、もう始めてもいいですか？　……ふふっ、昨日ふたりで考えるの、楽しかったから。']]
 ];
 let active=0,timer;
 const tabs=all('.tabs button'),thread=$('.thread'),choices=$('.choices'),stage=$('#chat-stage');
 function add(el,type,t,c=''){let n=document.createElement(type);n.className=c;n.textContent=t;if(type==='button')n.type='button';el.append(n);return n}
+const steps=all('.chat-steps li');
+function scene(step,label,time){
+ steps.forEach((item,i)=>{
+  if(i===step)item.setAttribute('aria-current','step');
+  else item.removeAttribute('aria-current');
+ });
+ stage.textContent=label;
+ thread.dataset.scene=['chat','home','morning'][step];
+ thread.replaceChildren();
+ choices.replaceChildren();
+ add(thread,'small',time);
+}
+function action(label,handler){
+ const button=add(choices,'button',label);
+ button.onclick=handler;
+ return button;
+}
 function start(i,moveFocus=false){
- clearTimeout(timer);active=i;pick(tabs,i);stage.textContent='チャットで返信する';let [time,question,...options]=chats[i];
- thread.replaceChildren();choices.replaceChildren();add(thread,'small',time+'　めい');add(thread,'p',question);
- options.forEach(([msg,reply,after])=>{add(choices,'button',msg).onclick=()=>{
-  choices.replaceChildren();add(thread,'p',msg,'you');let wait=add(thread,'small','めいが入力中…');
-  timer=setTimeout(()=>{
-   wait.remove();add(thread,'p',reply);stage.textContent='返信が届きました';
-   const home=add(choices,'button','帰宅後の会話を見る');
-   home.onclick=()=>{
-    thread.replaceChildren();choices.replaceChildren();stage.textContent='帰宅後の会話';add(thread,'small','19:15　リビングで、めいと');
-    add(thread,'p','「'+after+'」');
-    const next=add(choices,'button','別の話題を試す');next.onclick=()=>start((active+1)%tabs.length,true);next.focus();
-   };
-   if(document.activeElement===document.body)home.focus();
-  },550);
- }});
+ clearTimeout(timer);
+ active=i;
+ pick(tabs,i);
+ const [time,question,...options]=chats[i];
+ scene(0,'めいに返信する',time+'　めい');
+ add(thread,'p',question);
+ options.forEach(([msg,reply,after,morning])=>{
+  action(msg,()=>{
+   choices.replaceChildren();
+   add(thread,'p',msg,'you');
+   const wait=add(thread,'small','めいが入力中…');
+   timer=setTimeout(()=>{
+    wait.remove();
+    add(thread,'p',reply);
+    stage.textContent='返信が届きました';
+    const home=action('帰宅後の会話を見る',()=>{
+     scene(1,'帰宅後の会話','19:15　リビング');
+     add(thread,'p','「'+after+'」');
+     action('翌朝の会話を見る',()=>{
+      scene(2,'翌朝、めいと','07:00　ダイニング');
+      add(thread,'p','「'+morning+'」');
+      action('同じ話題でもう一度',()=>start(i,true)).focus();
+      action('別の話題を試す',()=>start((i+1)%tabs.length,true));
+     }).focus();
+    });
+    if(document.activeElement===document.body)home.focus();
+   },550);
+  });
+ });
  if(moveFocus)choices.querySelector('button')?.focus();
 }
 tabs.forEach((b,i)=>b.onclick=()=>start(i));$('.reset').onclick=()=>start(active,true);
