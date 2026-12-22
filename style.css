@@ -119,3 +119,17 @@ dialog{padding:16px;border:0;color:inherit;border-radius:20px;max-width:96vw;wid
 .follow-log{font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(min-width:741px){#shots{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:740px){.greet{right:4%;max-width:48%;transform:rotate(6deg)}}
+
+/* チャット体験の時間経過 */
+.chat-steps{display:flex;align-items:center;gap:6px;margin:16px 0 0;padding:0;list-style:none;font-size:12px;color:#795760}
+.chat-steps li{display:flex;align-items:center;gap:6px}
+.chat-steps li+li{flex:1}
+.chat-steps li+li:before{content:"";flex:1;height:1px;background:#e7cacf}
+.chat-steps [aria-current]{font-weight:700;color:#ad3150}
+.chat-steps [aria-current]:after{content:"";width:7px;height:7px;background:#db4d6c;border-radius:50%}
+.phone .thread:is([data-scene=home],[data-scene=morning]){margin:12px 0;padding:20px 14px 14px;border-radius:20px;background:radial-gradient(circle at 85% 28px,#fff8cc 0 10px,transparent 11px),linear-gradient(150deg,#43385e,#935d73)}
+.phone .thread[data-scene=morning]{background:radial-gradient(circle at 85% 28px,#fffef4 0 12px,#fff6bc 13px,transparent 30px),linear-gradient(150deg,#bfe7ef,#fff1d2 75%)}
+.thread[data-scene=home] small{color:white}
+.thread[data-scene=morning] small{color:#485363}
+.phone .thread:is([data-scene=home],[data-scene=morning]) p{max-width:none;margin:18px 0 0;background:#fffdfaf5;border-radius:14px;line-height:1.8}
+.chat-steps~.thread:not([data-scene=chat])+.choices button:first-child{background:#b83759;color:white}
