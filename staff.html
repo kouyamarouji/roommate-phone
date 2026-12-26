@@ -1,6 +1,21 @@
 <!doctype html>
 <html lang="ja">
 <head>
+<!-- Google Analytics 4 -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function(){
+  try { if (localStorage.getItem('calmnote.analytics') === 'off') return; }
+  catch (_) { return; }
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-RNZQV92J58';
+  gtag('js', new Date());
+  gtag('config', 'G-RNZQV92J58', {allow_google_signals:false, allow_ad_personalization_signals:false});
+  document.head.appendChild(tag);
+})();
+</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>スタッフ紹介｜ROOMMATE PHONE ～一ノ瀬めい～</title>
 <meta name="description" content="ROOMMATE PHONE ～一ノ瀬めい～ の制作スタッフを紹介します。">
@@ -44,6 +59,26 @@
 <a class="btn ghost" href="index.html">公式サイトへ戻る</a>
 </section>
 </main>
+<details style="max-width:48rem;margin:1.5rem auto;padding:0 1rem;font-size:.9rem;line-height:1.8">
+<summary style="cursor:pointer">アクセス解析について</summary>
+<p>Calm Note は、サイトの改善と広報の効果測定のために Google アナリティクスを使用しています。Cookie などを利用して、閲覧ページ、参照元、端末情報などを Google に送信します。詳しくは<a style="text-decoration:underline" href="https://policies.google.com/technologies/partner-sites?hl=ja">Google によるデータの利用について</a>をご覧ください。</p>
+<p>下のボタンで、このブラウザでの今後の計測を切り替えられます。設定はブラウザに保存され、ページが再読み込みされます。</p>
+<button type="button" id="analytics-choice" style="cursor:pointer;padding:.5em 1em;border:1px solid currentColor;border-radius:1em;color:inherit;background:transparent">アクセス解析を停止する</button>
+</details>
+<script>
+(function(){
+ const b = document.getElementById('analytics-choice');
+ function unavailable(){ b.textContent='設定を保存できません。再読み込み後は保存済みの設定が適用されます。'; b.disabled=true; }
+ try {
+   const off = localStorage.getItem('calmnote.analytics') === 'off';
+   if (off) b.textContent='アクセス解析を再開する';
+   b.onclick=function(){
+     try { localStorage.setItem('calmnote.analytics', off?'on':'off'); location.reload(); }
+     catch (_) { unavailable(); }
+   };
+ } catch (_) { unavailable(); }
+})();
+</script>
 <footer><a class="brand" href="index.html"><img src="favicon.svg" width="38" alt="">ROOMMATE PHONE</a><span>© Calm Note / ROOMMATE PHONE Project</span><div class="footer-links"><a href="https://x.com/Fyo____ller__q" target="_blank" rel="noopener noreferrer">Xで開発情報</a><a href="index.html#movie">プレイ動画を見る</a></div></footer>
 </body>
 </html>
