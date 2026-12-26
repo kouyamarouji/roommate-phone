@@ -98,8 +98,8 @@ tabs.forEach((b,i)=>b.onclick=()=>start(i));$('.reset').onclick=()=>start(active
 refreshTime();start(rotating(lastDay,chats.length));
 setInterval(refreshTime,15000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshTime()});
-const dlg=$('dialog');let group,index;
-function render(){let [src,t]=group[index];$('dialog img').src=src;$('dialog img').alt=t;$('dialog span').textContent=t;all('dialog div button').forEach(b=>b.hidden=group.length===1)}
+const dlg=$('#gallery-zoom');let group,index;
+function render(){let [src,t]=group[index];$('#gallery-zoom img').src=src;$('#gallery-zoom img').alt=t;$('#gallery-zoom span').textContent=t;all('#gallery-zoom div button').forEach(b=>b.hidden=group.length===1)}
 function zoom(items,i){group=items;index=i;render();dlg.showModal()}
 function move(n){index=(index+n+group.length)%group.length;render()}
 $('.prev').onclick=()=>move(-1);$('.next').onclick=()=>move(1);
@@ -108,7 +108,7 @@ dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
 function shots(sel,prefix,ext,arr){const items=arr.map(([s,t])=>['assets/'+prefix+s+ext,t]);items.forEach(([src,t],i)=>{let b=add($(sel),'button','');let img=document.createElement('img');img.loading='lazy';img.src=src;img.alt='';b.append(img,t);b.onclick=()=>zoom(items,i)})}
 shots('#shots','screenshot-','.jpg',[['title','タイトル'],['gameplay','めいとの会話'],['location','場所移動'],['sns','メッセージ'],['homecoming','おかえりなさい']]);
 shots('.trio','chat-','.webp',[['inbox','めいから届く'],['choice','返事を選ぶ'],['reply','めいからの返事']]);
-$('.map').onclick=()=>zoom([['assets/town-map.jpg','ふたりが暮らす街']],0);
+
 function openNews(){if(location.hash==='#life') $('#life').open=true}
 window.addEventListener('hashchange',openNews);openNews();
 $('.news a[href="#life"]').addEventListener('click',()=>{$('#life').open=true});
@@ -181,3 +181,127 @@ function setupHoliday() {
  show(0, false);
 }
 setupHoliday();
+
+// The 23 rectangles use coordinates in the original 1448 × 1086 illustration.
+function setupWalkMap() {
+ const modal = $('#walk-map');
+ if (!modal || !modal.showModal) return;
+ const view = $('.walk-view'), paper = $('.walk-paper'), pin = $('.walk-mark');
+ const list = $('.walk-bar select'), scaleText = $('.walk-tools output');
+ const width = 1448, height = 1086;
+ const groups={
+ '家の近く':[['主人公の家',132,814,207,187],['児童公園',261,973,229,135],['パン屋さん',318,687,154,132],['お花屋さん',510,683,167,128],['踏切',370,531,68,92]],
+ '駅と商店街':[['最寄り駅',829,533,410,139],['駅前商店街',804,657,170,146],['駅前スーパー',1041,662,186,149],['本屋さん',709,784,143,129],['ケーキ屋さん',876,791,149,119],['文具店',1016,808,127,119],['和菓子屋さん',962,917,168,129],['喫茶店',1184,929,201,159]],
+ '線路の北側':[['住宅街のスーパー',275,351,205,150],['ハーブ園',178,185,168,125],['図書館',408,208,178,147],['神社',558,168,132,146],['教会',805,204,196,239],['雑貨屋さん',861,376,146,124],['都立橘南高校',1021,237,207,230]],
+ '公園と川沿い':[['大きな公園',1277,255,309,389],['アイス屋さん',1160,422,161,125],['川沿いの遊歩道',1350,723,176,259]]
+};
+const places=new Map();
+for(const [area,points] of Object.entries(groups)){
+ const group=document.createElement('optgroup');group.label=area;list.append(group);
+ for(const [name,...coords] of points){group.append(new Option(name,name));places.set(name,coords)}
+}
+
+ const scaleButton = mode => modal.querySelector('[data-scale="'+mode+'"]');
+ let scale = 1, mode = 'fit', press;
+ const fit = () => Math.min(view.offsetWidth/width,view.offsetHeight/height,1);
+ function change(target, x=width/2, y=height/2) {
+  const min = fit();
+  scale = Math.max(min,Math.min(4,target));
+  paper.style.width = width*scale+'px';
+  paper.style.height = height*scale+'px';
+  view.scrollLeft = x*scale-view.clientWidth/2;
+  view.scrollTop = y*scale-view.clientHeight/2;
+  scaleText.textContent = Math.round(scale*100)+'%';
+  scaleButton('out').disabled = scale <= min+.001;
+  scaleButton('in').disabled = scale >= 4;
+ }
+ function reset() {
+  mode = 'fit';
+  list.value = '';
+  pin.hidden = true;
+  change(fit());
+ }
+ function manual(target) {
+  const r = paper.getBoundingClientRect(), v = view.getBoundingClientRect();
+  const x = (v.left+view.clientWidth/2-r.left)/scale;
+  const y = (v.top+view.clientHeight/2-r.top)/scale;
+  mode = 'custom';
+  change(target,x,y);
+ }
+ function locate(name) {
+  const box = places.get(name);
+  if (!box) return reset();
+  mode = 'place';
+  list.value = name;
+  const [x,y,w,h] = box;
+  Object.assign(pin.style,{
+   left:(x-w/2)*100/width+'%',top:(y-h/2)*100/height+'%',
+   width:w*100/width+'%',height:h*100/height+'%'
+  });
+  pin.hidden = false;
+  change(Math.min(2.5,view.clientWidth*.81/w,view.clientHeight*.8/h),x,y);
+ }
+ function open(name) {
+  modal.showModal();
+  // Always start with the map fitted so scrollbars from an earlier visit don't affect it.
+  paper.style.width = '0px';
+  paper.style.height = '0px';
+  locate(name);
+ }
+ for (const a of all('.walk-intro a')) {
+  a.onclick = e => {
+   if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+   e.preventDefault();
+   open('');
+  };
+ }
+ for (const b of all('.walk-picks button')) b.onclick = () => open(b.textContent.trim());
+ $('.walk-picks').hidden = false;
+ list.onchange = () => locate(list.value);
+ scaleButton('fit').onclick = reset;
+ scaleButton('actual').onclick = () => manual(1);
+ scaleButton('in').onclick = () => manual(scale*1.4);
+ scaleButton('out').onclick = () => manual(scale/1.4);
+ function at(e) {
+  const rect = paper.getBoundingClientRect();
+  const dx = (e.clientX-rect.left)/scale, dy = (e.clientY-rect.top)/scale;
+  let best, distance = Infinity;
+  for (const [name,[x,y,w,h]] of places) {
+   const a = Math.abs(dx-x)/w, b = Math.abs(dy-y)/h;
+   if (a<=.5 && b<=.5 && a*a+b*b<distance) {
+    distance = a*a+b*b;
+    best = name;
+   }
+  }
+  return best;
+ }
+ // Native touch scrolling, plus mouse dragging and a tap on any landmark.
+ view.onpointerdown = e => {
+  if (!e.isPrimary || e.button!==0 || e.target!==paper) {press=null; return;}
+  press = {x:e.clientX,y:e.clientY,left:view.scrollLeft,top:view.scrollTop,id:e.pointerId};
+  view.setPointerCapture(e.pointerId);
+ };
+ view.onpointermove = e => {
+  if (e.pointerType!=='mouse') return;
+  if (!press) {view.style.cursor = at(e) ? 'zoom-in' : 'grab'; return;}
+  view.style.cursor = 'grabbing';
+  view.scrollLeft = press.left+press.x-e.clientX;
+  view.scrollTop = press.top+press.y-e.clientY;
+ };
+ view.onpointerup = e => {
+  if (press && press.id===e.pointerId && Math.hypot(press.x-e.clientX,press.y-e.clientY)<6) {
+   const name = at(e);
+   if (name) locate(name);
+  }
+  press = null;
+ };
+ view.onlostpointercapture = view.onpointercancel = () => {press=null;view.style.cursor=''};
+ modal.onclick = e => {if (e.target===modal) modal.close()};
+ window.addEventListener('resize',()=>{
+  if (!modal.open) return;
+  if (mode==='fit') reset();
+  else if (mode==='place') locate(list.value);
+  else manual(scale);
+ });
+}
+setupWalkMap();
