@@ -116,3 +116,68 @@ $('.news a[href="#life"]').addEventListener('click',()=>{$('#life').open=true});
 // Pause other clips if another gameplay video is started.
 const movies=all('.movie-card video');
 movies.forEach(movie=>movie.addEventListener('play',()=>movies.forEach(other=>{if(other!==movie)other.pause()})));
+
+// Website-only short story. Decisions live only until this page is closed.
+function setupHoliday() {
+ const panel = $('.morning');
+ if (!panel) return;
+ const hours = all('.hours button');
+ const pictures = all('.still img');
+ const heading = $('.moment h3');
+ const quote = $('.mei-words p');
+ const actions = $('.morning-actions');
+ const opening = quote.textContent;
+ const intro = $('.morning-text');
+ const narration = [
+  intro.textContent,
+  'ソファには、しおりを挟んだ本が一冊。ベランダから、じょうろの水が葉っぱを打つ音がする。',
+  'テーブルに並んだカップはふたつ。めいが本を開いたまま、ソファの端に少し詰めてくれた。'
+ ];
+ const scenes = [
+  ['リビング', '読みかけの本', [opening, opening]],
+  ['ベランダ', 'ミントの新芽', [
+   'さっきの人、私も怪しいと思ってたんです。……あっ、お水、あげすぎちゃった。',
+   'さっきのお茶、ミントティーにしませんか？　ほら、葉っぱを指でそっと触ってみてください。いい香りでしょう？'
+  ]],
+  ['リビング', 'しおりの先', [
+   'さっきの人、最初のページにもう出てましたよ。ほら、ここ！　……一緒に、最初から読みます？',
+   'はい、ミントティー。……あっ、そこ、しおりを挟んでおいてください。せっかくのお茶、一緒にゆっくり飲みたいですから。'
+  ]]
+ ];
+ let choice = 0, reached = 0;
+ function show(i, focusHeading) {
+  const [place, title, words] = scenes[i];
+  panel.dataset.scene = String(i);
+  reached = Math.max(reached, i);
+  hours.forEach((button, j) => { button.disabled = j > reached; });
+  pick(hours, i);
+  pictures.forEach((image, j) => { image.hidden = i !== j; });
+  $('.moment-place').textContent = place;
+  $('.moment-title').textContent = title;
+  intro.textContent = narration[i];
+  quote.textContent = words[choice];
+  actions.replaceChildren();
+  const option = (label, run) => { add(actions, 'button', label).onclick = run; };
+  if (i === 0) {
+   ['この人、怪しくない？', 'あとでお茶にしようか。'].forEach((label, j) => {
+    option(label, () => { choice = j; reached = 0; show(1, true); });
+   });
+  } else if (i === 1) {
+   option('09:38　リビングに戻る →', () => show(2, true));
+  } else {
+   option('もう一度、朝から', () => { reached = 0; show(0, true); });
+   const link = add(actions, 'a', 'チャットも体験する →');
+   link.href = '#chat-demo';
+  }
+  if (focusHeading) {
+   heading.focus({preventScroll:true});
+   const rect = heading.getBoundingClientRect();
+   if (rect.top < $('header').offsetHeight || rect.bottom > window.innerHeight) {
+    heading.scrollIntoView({block:'start'});
+   }
+  }
+ }
+ hours.forEach((button, i) => { button.onclick = () => show(i, false); });
+ show(0, false);
+}
+setupHoliday();

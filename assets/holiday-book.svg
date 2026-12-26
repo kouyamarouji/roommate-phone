@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216" fill="none" stroke="#714a46" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+  <linearGradient id="paper"><stop stop-color="#fff6df"/><stop offset=".78" stop-color="#fffef5"/><stop offset="1" stop-color="#f5debb"/></linearGradient>
+  <g id="star" fill="#ffca58" stroke="none"><path d="M0-14Q1-2 11 0Q1 2 0 14Q-1 2-11 0Q-1-2 0-14"/></g>
+  <g id="leaf"><path d="M0 0Q-9-3-9-10L-13-11L-11-16L-14-18Q-14-28 0-36Q14-28 14-18L11-16L13-11L9-10Q9-3 0 0Z" fill="currentColor" stroke="#4f7860"/><path d="M0 5V-26M0-9L-6-15M0-16L6-22" stroke="#4f7860" stroke-width="1.5"/></g>
+  <g id="mint" color="#99c77b"><use href="#leaf" transform="rotate(-56)"/><use href="#leaf" transform="rotate(27) scale(1.25)" color="#8bbf8c"/><use href="#leaf" transform="rotate(92) scale(.82)" color="#b9d98b"/></g>
+  <g id="page">
+   <path d="M0 4Q-31-10-106 5L-118 121Q-47 106 0 127" fill="#edd6b0"/>
+   <path d="M-117 115Q-41 99 0 121" stroke="#b99472"/>
+   <path d="M0 0Q-36-20-104-5L-115 107Q-48 93 0 116Z" fill="url(#paper)"/>
+   <path d="M-83 14Q-51 8-20 16M-85 25Q-51 19-20 27M-87 36Q-51 30-20 38M-88 47Q-51 41-20 49M-89 58Q-51 52-20 60M-90 69Q-51 63-20 71M-91 80Q-62 74-46 79" stroke="#ccaa8d" stroke-width="2"/>
+  </g>
+  <g id="book">
+   <path d="M-110 4Q-48-7 0 9Q48-7 110 4L126 129Q63 116 11 135Q0 144-11 135Q-63 116-126 129Z" fill="#84b7ac"/>
+   <use href="#page"/><use href="#page" transform="scale(-1 1)"/>
+   <path d="M35-8L41 133L49 124L60 133L51-10Z" fill="#ee7582"/>
+   <path d="M42-3L48 108" stroke="#ffbfac"/>
+  </g>
+</defs>
+<ellipse cx="180" cy="183" rx="142" ry="15" fill="#b27e61" opacity=".17" stroke="none"/>
+<use href="#star" x="42" y="60"/><use href="#star" x="308" y="42"/><use href="#star" transform="translate(325 66) scale(.6)"/>
+<use href="#book" transform="translate(164 44) rotate(-7)"/>
+<use href="#mint" transform="translate(274 156) rotate(20) scale(1.2)"/>
+<path d="M87 42L80 25M99 39L102 20M74 47L61 39" stroke="#e29864" stroke-width="4"/>
+</svg>
