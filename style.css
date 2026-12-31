@@ -287,3 +287,13 @@ dialog{padding:16px;border:0;color:inherit;border-radius:20px;max-width:96vw;wid
 .shots img{aspect-ratio:auto 674/1536}
 .shots img:is([src$="-title.jpg"],[src$="-gameplay.jpg"],[src$="-location.jpg"]){aspect-ratio:auto 720/1640}
 html:has(#walk-map[open]){overflow:hidden}
+
+/* Keep the full menu usable with the other works link. */
+@media(min-width:921px) and (max-width:1120px){
+ .bar nav{gap:9px;font-size:12px}
+ .bar{width:96%;gap:10px}
+ .bar .mini{padding-inline:10px}
+}
+@media(max-width:920px){
+ #global-nav.open{max-height:calc(100vh - 66px);max-height:calc(100dvh - 66px);overflow-y:auto;overscroll-behavior:contain}
+}
