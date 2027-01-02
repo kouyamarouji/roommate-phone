@@ -101,6 +101,14 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshTim
 const dlg=$('#gallery-zoom');let group,index;
 function render(){let [src,t]=group[index];$('#gallery-zoom img').src=src;$('#gallery-zoom img').alt=t;$('#gallery-zoom span').textContent=t;all('#gallery-zoom div button').forEach(b=>b.hidden=group.length===1)}
 function zoom(items,i){group=items;index=i;render();dlg.showModal()}
+const postcard=$('.postcard');
+if(postcard && typeof dlg.showModal==='function'){
+ postcard.addEventListener('click',e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();
+  zoom([[postcard.href,'2027年　新年のご挨拶']],0);
+ });
+}
 function move(n){index=(index+n+group.length)%group.length;render()}
 $('.prev').onclick=()=>move(-1);$('.next').onclick=()=>move(1);
 dlg.onkeydown=e=>{if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1)};
